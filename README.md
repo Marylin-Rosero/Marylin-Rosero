@@ -2,11 +2,11 @@
     <img width="200" src="https://i.pinimg.com/736x/87/46/f9/8746f9646c0f5436e5bd5804f6a51a31.jpg">
 </p>
 
-<h1> Hola 👋, Soy Marylin Rosero>! <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px> </h1>
+<h1> Hi 👋,I am Marylin Rosero>! <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px> </h1>
 <p align='center'>
 </p>
 
-En este momento estoy trabajando en mi portafolio
+I am currently working on my portfolio.
 
 <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
